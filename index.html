@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Con Rắn</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-wrapper">
+      <header class="header">
+        <div>
+          <h1>Game Con Rắn</h1>
+          <p>Điều khiển bằng phím mũi tên hoặc WASD. Nhấn Enter để bắt đầu/tạm dừng.</p>
+        </div>
+        <div class="scoreboard">
+          <div>
+            <span class="label">Điểm</span>
+            <span id="score">0</span>
+          </div>
+          <div>
+            <span class="label">Kỷ lục</span>
+            <span id="best-score">0</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="stage">
+        <canvas id="game" width="480" height="480" aria-label="Bàn chơi con rắn"></canvas>
+        <aside class="panel">
+          <h2>Hướng dẫn</h2>
+          <ul>
+            <li>Ăn các viên mồi phát sáng để tăng điểm.</li>
+            <li>Tránh đâm vào tường hoặc chính mình.</li>
+            <li>Nhấn R để chơi lại nhanh.</li>
+          </ul>
+          <div class="status" id="status">Nhấn Enter để bắt đầu.</div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
